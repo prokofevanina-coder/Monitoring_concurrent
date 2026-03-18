@@ -1,0 +1,10 @@
+.env
+history.json
+outputs/
+dist/
+build/
+__pycache__/
+.venv/
+venv/
+*.spec
+
